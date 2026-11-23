@@ -1,0 +1,27 @@
+{
+  "name": "zhiyuan_cs5610_arcade-realtime",
+  "version": "1.0.0",
+  "description": "Realtime arcade server with Hono and WebSocket",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc && node --env-file=.env dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@peacestay/arcade-core": "^0.6.0",
+    "hono": "^4.13.21",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.0.2"
+  }
+}
