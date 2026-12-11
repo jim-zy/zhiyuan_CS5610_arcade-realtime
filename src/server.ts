@@ -25,6 +25,7 @@ app.get("/ws",
         return {
             onMessage: (evt, ws) => handleMessage(conn, evt.data, ws),
             onClose: (_evt, ws) => handleClose(conn, ws),
+            onError: () => console.error("Socket error"),
         };
     })
 );
